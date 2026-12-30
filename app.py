@@ -78,4 +78,4 @@ def update_status(application_id):
 
 if __name__ == "__main__":
     app.run(debug=True)
-S
+
