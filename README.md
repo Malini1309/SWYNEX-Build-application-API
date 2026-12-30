@@ -45,3 +45,9 @@ Example request body:
 ## Run Locally
 pip install -r requirements.txt
 python app.py
+
+## Assumptions and Limitations
+
+- Data is stored in memory only, so applications are lost when the server restarts.
+- No database or authentication is used in this version.
+- Only synthetic test data was used.
